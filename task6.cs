@@ -1,0 +1,10 @@
+int[] numbers = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+Console.WriteLine("Исходный массив:");
+Console.WriteLine(string.Join(" ", numbers));
+int first1 = numbers[0];
+Array.Reverse(numbers);
+int first2 = numbers[0];
+Console.WriteLine("Развернутый массив:");
+Console.WriteLine(string.Join(" ", numbers));
+Console.WriteLine($"Первый элемент до: {first1}");
+Console.WriteLine($"Первый элемент после: {first2}");
